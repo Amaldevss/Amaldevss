@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a3d,100:6a00ff&height=220&section=header&text=Amaldev%20S%20S&fontSize=55&fontColor=00fff2&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20%26%20AI%2FML%20Developer&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a3d,100:6a00ff&height=200&section=header&text=Amaldev%20S%20S&fontSize=50&fontColor=00fff2&animation=fadeIn&fontAlignY=45" width="100%"/>
+<p align="center"><i>Software Engineer &nbsp;|&nbsp; Full Stack &amp; AI/ML Developer</i></p>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00FFF2&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+(MERN);AI+%2F+ML+Engineer+in+the+making;GATE+2026+Qualified;Ex-Intern+%40+RIKEN%2C+Japan;Building+scalable%2C+intelligent+software" alt="Typing SVG" />
