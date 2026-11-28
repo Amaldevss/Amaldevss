@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amaldev S S · 3D</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#080B16;color:#EAFBFF;font-family:system-ui,sans-serif}
+canvas{display:block}
+main{position:fixed;inset:auto 0 8vh;text-align:center;padding:0 16px}
+h1{margin:0;font-size:clamp(28px,6vw,60px);letter-spacing:3px}
+a{color:#00D9FF;margin:0 10px}
+</style>
+</head>
+<body>
+<main><h1>AMALDEV S S</h1><p>Software Engineering · AI/ML · Full-Stack</p>
+<a href="https://github.com/Amaldevss">GitHub</a><a href="https://amaldevss.github.io/portfolio_website/">Portfolio</a><a href="https://www.linkedin.com/in/amaldevss/">LinkedIn</a></main>
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+const scene=new THREE.Scene(), cam=new THREE.PerspectiveCamera(60,innerWidth/innerHeight,.1,100);
+cam.position.z=7;
+const r=new THREE.WebGLRenderer({antialias:true});
+r.setPixelRatio(Math.min(devicePixelRatio,2)); r.setSize(innerWidth,innerHeight);
+document.body.prepend(r.domElement);
+const wire=(g,color,opacity)=>new THREE.Mesh(g,new THREE.MeshBasicMaterial({color,wireframe:true,transparent:true,opacity}));
+const core=wire(new THREE.IcosahedronGeometry(1.5,1),0x00d9ff,.8);
+const knot=wire(new THREE.TorusKnotGeometry(2.4,.04,200,8,2,3),0x8b7cff,.5);
+const pos=new Float32Array(6000).map(()=>(Math.random()-.5)*30);
+const sg=new THREE.BufferGeometry(); sg.setAttribute('position',new THREE.BufferAttribute(pos,3));
+const stars=new THREE.Points(sg,new THREE.PointsMaterial({color:0xeafbff,size:.03}));
+const group=new THREE.Group(); group.add(core,knot); group.position.y=.8; scene.add(group,stars);
+let mx=0,my=0;
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+addEventListener('resize',()=>{cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();r.setSize(innerWidth,innerHeight)});
+r.setAnimationLoop(t=>{
+  const s=t/1000;
+  core.rotation.set(s*.2,s*.3,0); knot.rotation.set(s*.1,-s*.15,s*.05); stars.rotation.y=s*.02;
+  group.rotation.x+=(my*.8-group.rotation.x)*.05; group.rotation.y+=(mx*1.2-group.rotation.y)*.05;
+  r.render(scene,cam);
+});
+</script>
+</body>
+</html>

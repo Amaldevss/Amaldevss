@@ -1,241 +1,229 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a3d,100:6a00ff&height=200&section=header&text=Amaldev%20S%20S&fontSize=50&fontColor=00fff2&animation=fadeIn&fontAlignY=45" width="100%"/>
-<p align="center"><i>Software Engineer &nbsp;|&nbsp; Full Stack &amp; AI/ML Developer</i></p>
+<img src="./assets/hero.svg" width="100%" alt="Amaldev S S - Software Engineering, AI/ML, Full-Stack Development"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00FFF2&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+(MERN);AI+%2F+ML+Engineer+in+the+making;GATE+2026+Qualified;Ex-Intern+%40+RIKEN%2C+Japan;Building+scalable%2C+intelligent+software" alt="Typing SVG" />
-</a>
+<!-- After enabling GitHub Pages for this repo, uncomment:
+<a href="https://amaldevss.github.io/Amaldevss/">🪐 Enter the interactive 3D view</a>
+-->
 
-<br/>
+<a href="https://amaldevss.github.io/portfolio_website/"><img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=07111F" alt="PORTFOLIO"/></a>
+<a href="https://www.linkedin.com/in/amaldevss/"><img src="https://img.shields.io/badge/LINKEDIN-161B2E?style=for-the-badge&logo=linkedin&logoColor=00D9FF" alt="LINKEDIN"/></a>
+<a href="mailto:amaldevss05@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161B2E?style=for-the-badge&logo=gmail&logoColor=00D9FF" alt="EMAIL"/></a>
+<a href="https://github.com/Amaldevss"><img src="https://img.shields.io/badge/GITHUB-161B2E?style=for-the-badge&logo=github&logoColor=00D9FF" alt="GITHUB"/></a>
 
-[![GitHub followers](https://img.shields.io/github/followers/Amaldevss?label=Follow&style=for-the-badge&color=6a00ff&logo=github)](https://github.com/Amaldevss)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=00fff2&color=1a1a3d)](https://linkedin.com/in/amaldevss)
-[![Gmail](https://img.shields.io/badge/Email-Reach%20Out-0d1117?style=for-the-badge&logo=gmail&logoColor=00fff2&color=1a1a3d)](mailto:amaldevss05@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=Amaldevss&style=for-the-badge&color=6a00ff&label=PROFILE+VIEWS)](https://github.com/Amaldevss)
+<img src="https://komarev.com/ghpvc/?username=Amaldevss&style=flat-square&color=00D9FF&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/Amaldevss?style=flat-square&color=00D9FF&labelColor=161B2E&label=FOLLOWERS" alt="GitHub followers"/>
 
 </div>
 
-<br/>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🚀 About Me
+## `01` · About Me
+
+I'm a **Computer Science undergraduate** passionate about building intelligent, scalable and meaningful software. I enjoy taking ideas from their earliest stages and turning them into practical applications.
 
 ```yaml
-name: "Amaldev S S"
-role: "Computer Science Undergraduate | Full Stack & AI/ML Developer"
-location: "Thiruvananthapuram, Kerala, India"
-education: "B.Tech CSE @ Mar Baselios College of Engineering and Technology (CGPA: 9.12/10)"
-gate: "GATE 2026 Qualified — Computer Science Engineering"
-focus: ["Full Stack Development", "Machine Learning", "System Design", "Open Source"]
-currently: "Interning experiences across ML, Software Development & International Research"
+name       : Amaldev S S
+education  : B.Tech Computer Science & Engineering
+college    : Mar Baselios College of Engineering and Technology
+cgpa       : 9.12 / 10
+milestone  : GATE 2026 Qualified
+location   : Kerala, India
+interests  : [Full-Stack, AI/ML, Agentic AI, System Design]
 ```
 
-- 🔭 I enjoy building scalable software solutions that combine clean architecture, performance, and intuitive user experiences.
-- 🌐 Hands-on experience across the **MERN stack**, **AI/ML pipelines**, and **cross-team international development** (RIKEN, Japan).
-- 🧠 Passionate about turning research-grade ideas — regression models, NLP pipelines, deep learning classifiers — into usable products.
-- 🏆 Smart India Hackathon (SIH) qualifier — 2024 & 2025, and Team Lead for SIH 2025.
-- 🌱 Currently deepening my expertise in **Agentic AI** and **Cloud-native system design**.
-- 📫 Reach me at **amaldevss05@gmail.com**
+- 🌏 International application development internship at **RIKEN, Japan**
+- 🧠 Built machine learning models, NLP applications and full-stack systems
+- 🏆 Smart India Hackathon qualifier in 2024 and 2025 (Team Lead, 2025)
+- 🌱 Currently exploring Agentic AI, cloud technologies and system design
 
-<br/>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 💻 Tech Stack
+## `02` · Tech Universe
 
 <div align="center">
 
-**Languages**
+<img src="./assets/skills.svg" width="100%" alt="Rotating 3D sphere of technical skills"/>
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00fff2)
-![Java](https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=00fff2)
-![C](https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=00fff2)
-![C++](https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00fff2)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=00fff2)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=00fff2)
-![Flutter](https://img.shields.io/badge/Flutter-0d1117?style=for-the-badge&logo=flutter&logoColor=00fff2)
-![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=00fff2)
-![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=00fff2)
-
-**Backend & Database**
-
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=node.js&logoColor=00fff2)
-![Express](https://img.shields.io/badge/Express.js-0d1117?style=for-the-badge&logo=express&logoColor=00fff2)
-![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=00fff2)
-
-**AI / ML**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1117?style=for-the-badge&logo=tensorflow&logoColor=00fff2)
-![Keras](https://img.shields.io/badge/Keras-0d1117?style=for-the-badge&logo=keras&logoColor=00fff2)
-![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=for-the-badge&logo=opencv&logoColor=00fff2)
-![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=00fff2)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=00fff2)
-![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00fff2)
-![VS Code](https://img.shields.io/badge/VS%20Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=00fff2)
-![Colab](https://img.shields.io/badge/Google%20Colab-0d1117?style=for-the-badge&logo=googlecolab&logoColor=00fff2)
-![AWS](https://img.shields.io/badge/AWS-0d1117?style=for-the-badge&logo=amazonaws&logoColor=00fff2)
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,react,html,css,nodejs,express,mongodb,postgres,tensorflow,opencv,git,github,vscode,linux,aws&theme=dark&perline=10" alt="Python, Java, C, C++, JavaScript, React, HTML, CSS, Node.js, Express, MongoDB, PostgreSQL, TensorFlow, OpenCV, Git, GitHub, VS Code, Linux, AWS"/>
 
 </div>
 
-<br/>
+<details>
+<summary><b>Full toolkit</b></summary>
 
-## 🧩 Featured Projects
+| Area | Technologies / Concepts |
+|---|---|
+| Programming | Python, Java, C, C++, JavaScript |
+| Web Development | React, HTML, CSS, Node.js, Express.js |
+| Databases | MongoDB, PostgreSQL |
+| AI / ML | TensorFlow, Keras, OpenCV, NumPy |
+| Core CS | DSA, OOP, DBMS, Operating Systems |
+| Tools | Git, GitHub, VS Code, Google Colab, Linux |
+| Other interests | REST APIs, NLP, RAG, Agentic AI |
+
+</details>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## `03` · Selected Projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
+
+### ⚙️ IndusShare
+**Agentic AI for Collaborative Manufacturing**
+
+An AI-powered industrial decision-support system that helps manufacturers discover, evaluate and orchestrate production resources through natural-language requirements.
+
+`Agentic AI` `LLM` `RAG` `PostgreSQL` `Optimization`
+
+</td>
+<td width="50%" valign="top">
 
 ### 🔗 Trial Chain
-**Secure Clinical Trial Management System**
+**Secure Clinical Trial Management**
 
-Blockchain-based prototype improving transparency, integrity, and tamper-resistance of clinical trial data, with role-based access control (RBAC) for secure multi-user interactions.
+A blockchain-based prototype for transparency, data integrity and tamper-resistance in clinical trial workflows, with role-based access control.
 
 `Blockchain` `MERN` `RBAC`
 
-[![Repo](https://img.shields.io/badge/GitHub-Repo-1a1a3d?style=flat-square&logo=github&logoColor=00fff2)](https://github.com/Amaldevss)
-
 </td>
-<td width="50%">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### ♻️ WasteX AI
-**AI-Driven Waste Classification System**
+**Intelligent Waste Classification**
 
-Deep learning image classification pipeline automating multi-class waste identification, trained on a ~20,000-image Kaggle dataset with high validation accuracy.
+A deep-learning system for multi-class waste identification, trained on a dataset of approximately 20,000 images.
 
 `TensorFlow` `Keras` `OpenCV`
 
-[![Repo](https://img.shields.io/badge/GitHub-Repo-1a1a3d?style=flat-square&logo=github&logoColor=00fff2)](https://github.com/Amaldevss)
-
 </td>
-</tr>
-<tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 📄 Hireza
-**AI-Powered Resume Scanner**
+**AI-Powered Resume Analysis**
 
-NLP-based resume screening system automating candidate shortlisting with extraction and ranking pipelines to surface relevant skills and experience.
+An NLP-based screening system that extracts candidate information and supports ranking against job requirements.
 
 `NLP` `Node.js` `MongoDB`
 
-[![Repo](https://img.shields.io/badge/GitHub-Repo-1a1a3d?style=flat-square&logo=github&logoColor=00fff2)](https://github.com/Amaldevss)
-
-</td>
-<td width="50%">
-
-### 🩺 AyurSutra
-**Patient Management & Therapy Scheduling Platform**
-
-AI-driven healthcare platform for therapy scheduling and patient management with secure data handling for patient-provider communication.
-
-`Full Stack` `Healthcare`
-
-[![Repo](https://img.shields.io/badge/GitHub-Repo-1a1a3d?style=flat-square&logo=github&logoColor=00fff2)](https://github.com/Amaldevss)
-
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
+
+### 🩺 AyurSutra
+**Patient Management & Therapy Scheduling**
+
+A healthcare platform concept focused on patient management, therapy scheduling and patient-provider workflows.
+
+`Full Stack` `Healthcare`
+
+</td>
+<td width="50%" valign="top">
 
 ### 🚨 Keikoku
 **Disaster Management System**
 
-Real-time disaster alert web application with location-based secure notifications and backend alert management to identify affected areas during emergencies.
+A web application concept with location-based alerts, notifications and emergency information workflows.
 
-`Web Development` `Alert Systems` `Automation`
-
-[![Repo](https://img.shields.io/badge/GitHub-Repo-1a1a3d?style=flat-square&logo=github&logoColor=00fff2)](https://github.com/Amaldevss)
-
-</td>
-<td width="50%">
-
-### ➕ More on GitHub
-Explore all repositories, experiments, and contributions on my profile.
-
-[![Repos](https://img.shields.io/badge/View-All%20Repositories-1a1a3d?style=flat-square&logo=github&logoColor=00fff2)](https://github.com/Amaldevss?tab=repositories)
+`Web Development` `Alert Systems`
 
 </td>
 </tr>
 </table>
 
-<br/>
-
-## 💼 Experience
-
-| Role | Organization | Duration |
-|---|---|---|
-| Application Developer Intern | **RIKEN, Japan** 🇯🇵 | Dec 2025 – Mar 2026 |
-| Software Developer Intern | Manipal School of Information Sciences | Dec 2024 – Apr 2025 |
-| Full Stack Developer Intern | ICT Academy of Kerala | Dec 2024 – Jan 2025 |
-
-<br/>
-
-## 📊 GitHub Statistics
-
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Amaldevss&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00fff2&icon_color=6a00ff&text_color=c9d1d9" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Amaldevss&theme=dark&hide_border=true&background=0d1117&ring=6a00ff&fire=00fff2&currStreakLabel=00fff2" width="49%"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Amaldevss&theme=react-dark&bg_color=0d1117&color=00fff2&line=6a00ff&point=ffffff&hide_border=true" width="99%"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Amaldevss&theme=darkhub&no-frame=true&no-bg=false&column=7&margin-w=8&margin-h=8&row=1" width="99%"/>
+<a href="https://github.com/Amaldevss?tab=repositories"><img src="https://img.shields.io/badge/ALL%20REPOSITORIES-161B2E?style=for-the-badge&logo=github&logoColor=00D9FF" alt="ALL REPOSITORIES"/></a>
 </div>
 
-<br/>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🏆 Achievements & Certifications
+## `04` · Experience
 
-**Achievements**
-- 🎓 Qualified **GATE 2026** — Computer Science Engineering
-- 🇯🇵 International technical internship at **RIKEN, Japan**
-- 💡 Qualified for **Smart India Hackathon (SIH)** — 2024 & 2025 (Team Lead, 2025)
-- 🎖️ National Means-cum-Merit Scholarship (NMMSE) & Rajyapuraskar Scout Award recipient
+### 🇯🇵 RIKEN, Japan · Application Developer Intern
+`Dec 2025 – Mar 2026`
+- Developed responsive UI components for real-world application workflows
+- Worked with an international virtual development team
+- Gained experience in application development and collaborative engineering
 
-**Certifications**
-- Python for Data Science — IIT Madras (NPTEL)
-- Data Analytics with Python — IIT Roorkee (NPTEL)
-- Machine Learning & Deep Learning: Fundamentals & Applications — IIT Guwahati (NPTEL)
-- AWS Generative AI Foundations — AWS Academy
-- C and C++ Programming — BECIL
-- Introduction to Natural Language Processing — Infosys Springboard
-- Java Programming — Infosys Springboard
+### 🔬 Manipal School of Information Sciences · Software Developer Intern
+`Dec 2024 – Apr 2025`
+- Developed regression-based ML models to predict MEMS sensor material characteristics
+- Built a GUI-based calculator for real-time predictive estimates
+- Worked across data extraction, preprocessing, model development and interface integration
 
-<br/>
+### 💻 ICT Academy of Kerala · Full Stack Developer Intern
+`Dec 2024 – Jan 2025`
+- Built MERN-stack web applications with authentication and modular architecture
+- Designed and integrated REST APIs
+- Developed responsive interfaces in a collaborative environment
 
-## 🌱 Currently Learning
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-`Agentic AI (IBM SkillsBuild)` • `Full Stack Development (Intel Unnati)` • `Cloud & System Design`
-
-<br/>
-
-## ✨ Leadership & Community
-
-- 👥 **Team Lead**, Smart India Hackathon 2025 — led a multidisciplinary team through planning, development, and final presentation.
-- 🏕️ **Unit Leader**, Rajyapuraskar Scouts — coordinated camps, community service, and team activities.
-- 💻 Freelance Full Stack Developer; conducted academic tuition sessions for school students for 3 years.
-
-<br/>
-
-## 💬 Quote
-
-> "Continuous learning and clean architecture aren't optional — they're the foundation of software that lasts."
-
-<br/>
-
-## 📫 Connect With Me
+## `05` · GitHub Activity
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-amaldevss05%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=00fff2)](mailto:amaldevss05@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-amaldevss-0d1117?style=for-the-badge&logo=linkedin&logoColor=00fff2)](https://linkedin.com/in/amaldevss)
-[![GitHub](https://img.shields.io/badge/GitHub-Amaldevss-0d1117?style=for-the-badge&logo=github&logoColor=00fff2)](https://github.com/Amaldevss)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Amaldevss&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8B7CFF&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amaldevss&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=E6EDF3" alt="Most used languages"/>
+
+<img src="https://streak-stats.demolab.com?user=Amaldevss&hide_border=true&background=0D1117&ring=00D9FF&fire=8B7CFF&currStreakLabel=00D9FF&sideLabels=E6EDF3&dates=9CA3AF&currStreakNum=E6EDF3&sideNums=E6EDF3" width="90%" alt="GitHub streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Amaldevss&bg_color=0D1117&color=00D9FF&line=8B7CFF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a00ff,50:1a1a3d,100:0d1117&height=120&section=footer" width="100%"/>
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## `06` · Achievements & Certifications
+
+- 🎓 **GATE 2026 Qualified**, Computer Science and Engineering
+- 🇯🇵 International internship experience at **RIKEN, Japan**
+- 🏆 **Smart India Hackathon** qualifier, 2024 and 2025
+- 🎖️ National Means-cum-Merit Scholarship (NMMSE)
+- 🏕️ Rajyapuraskar Scout Award
+
+<details>
+<summary><b>Certifications & learning</b></summary>
+
+- Python for Data Science, IIT Madras (NPTEL)
+- Data Analytics with Python, IIT Roorkee (NPTEL)
+- Machine Learning & Deep Learning, IIT Guwahati (NPTEL)
+- AWS Generative AI Foundations, AWS Academy
+- C and C++ Programming, BECIL
+- Introduction to Natural Language Processing, Infosys Springboard
+- Java Programming, Infosys Springboard
+- IBM SkillsBuild, AI Agent Architect
+
+</details>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## `07` · Beyond the Code
+
+- 👥 **Team Lead**, Smart India Hackathon 2025: planning, development and presentation
+- 🏕️ **Unit Leader**, Rajyapuraskar Scouts: leadership, camps and community activities
+- 💻 Freelance full-stack development
+- 📚 Three years of academic tuition for school students
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<div align="center">
+
+### HAVE AN IDEA? LET'S BUILD SOMETHING MEANINGFUL.
+
+<a href="https://amaldevss.github.io/portfolio_website/"><img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=07111F" alt="PORTFOLIO"/></a>
+<a href="https://www.linkedin.com/in/amaldevss/"><img src="https://img.shields.io/badge/LINKEDIN-161B2E?style=for-the-badge&logo=linkedin&logoColor=00D9FF" alt="LINKEDIN"/></a>
+<a href="mailto:amaldevss05@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161B2E?style=for-the-badge&logo=gmail&logoColor=00D9FF" alt="EMAIL"/></a>
+<a href="https://github.com/Amaldevss"><img src="https://img.shields.io/badge/GITHUB-161B2E?style=for-the-badge&logo=github&logoColor=00D9FF" alt="GITHUB"/></a>
+
+*"Stay curious. Build with purpose. Keep improving."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:24134A,50:101B32,100:080B16" width="100%" alt=""/>
 
 </div>
