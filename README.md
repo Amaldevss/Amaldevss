@@ -174,7 +174,7 @@ A web application concept with location-based alerts, notifications and emergenc
 
 <img src="https://streak-stats.demolab.com?user=Amaldevss&hide_border=true&background=0D1117&ring=00D9FF&fire=8B7CFF&currStreakLabel=00D9FF&sideLabels=E6EDF3&dates=9CA3AF&currStreakNum=E6EDF3&sideNums=E6EDF3" width="90%" alt="GitHub streak"/>
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contribution graph"/>
 
 </div>
 
